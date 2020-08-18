@@ -4,7 +4,7 @@ Hydra is a high performance, parallel software for Bayesian inference of spike a
 
 ## Installing hydra
 
-Hydra is best supported by intel compilers on AVX >=2 architectures, in a single node or on a distributed environment through MPI. See Requirements and Installation for further details.
+Hydra is best supported by intel compilers on AVX >=2 architectures, in a single node or on a distributed environment through MPI. See [Requirements and installation](https://github.com/medical-genomics-group/hydra/wiki/Requirements-and-Installation) for further details.
 
 ## Using Hydra
 
