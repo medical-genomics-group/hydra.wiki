@@ -1,0 +1,28 @@
+# Hydra
+
+Hydra is a high performance, parallel software for Bayesian inference of spike and slab models for linear regression and survival analysis in GWAS. It is written in C++ using extensive optimisations and code vectorisation. It relies on plink's .bed format, it allows to load all data into memory either as the original .bed representation (medium memory requirements and fast computation), sparse index representation(big memory requirements and very fast computation) and mixed representation (optimal memory requirements and fast computation).
+
+## Installing hydra
+
+Hydra is best supported by intel compilers on AVX >=2 architectures, in a single node or on a distributed environment through MPI. See Requirements and Installation for further details.
+
+## Using Hydra
+
+Hydra has two main modes:
+
+- BayesRR for grouped spike and slab Bayesian linear regression with finite mixture slabs. This model outperforms traditional GWAS in its power to detect small effect sizes (potential causal variants) while adjusting for potential biases from strong LD between SNPs, additionally it allows to convey prior biological information into our model in the form of group annotations. A BayesRR model with only one group and 4 mixtures is equivalent to the BayesR model. See BayesRR for usage and further details.
+
+- BayesW for grouped spike and slab Bayesian inference on survival analysis with Weibull likelihoods. See BayesW for further details.
+
+Before using any of the above models, it may be necessary to build a sparse index file if working with the sparse index or mixed representation. We also allow to split this sparse file in order to distribute in many computing nodes. See Preprocessing for further details.
+
+## Hydra output
+
+Hydra's main output consists of a csv file with the model's hyper-parameters (variance explained by group, residuals variance, heritability and markers in the model per sample). Each column of the file represents an hyper parameter and each row a posterior sample. See Hyperparameter-csv for further info. The other main output is a binary file with extension .bet, which stores the effect sizes per snp per sample, this file needs post processing in order to be amenable to downstream analyses, see Effects-bet for further information.
+
+For a full list of output files and their usage see Hydra-output.
+
+## Citing Hydra
+
+
+
