@@ -7,7 +7,7 @@ You can invoke preprocessing by calling hydra with the following flag :
 `--bed-to-sparse`
 
 
-# Options
+## Options
 `--bfile` Input data as .bed file, you need to specify the file name without the .bed extension.
 
 `--pheno` Input phenotype file.
@@ -19,6 +19,6 @@ You can invoke preprocessing by calling hydra with the following flag :
 `--sparse-basename` Name of output sparse files.
 
 
-# Example
+## Example
 
 `~/hydra/build/src/hydra --bed-to-sparse --bfile ukb_chr2_N_QC --pheno data.phen --blocks-per-rank 4 --sparse-dir . --sparse-dirukb_chr2_N_QC`
