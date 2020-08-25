@@ -18,11 +18,11 @@ You can invoke BayesRR by calling hydra with the following flag
 
 `--groupPriorsFile <group priors file>` In case the default priors over the hyper-parameters need to be changed, the format should be of a text file with as many lines as there are groups.
 
-`--sparse-sync` 
+`--sparse-sync` Not available for BayesW.
 
-`--bed-sync`
+`--bed-sync` Not available for BayesW.
 
-`--threshold-fnz` 
+`--threshold-fnz` Not available for BayesW.
 
 `--bfile` Input data as .bed file, you need to specify the file name without the .bed extension. 
 
