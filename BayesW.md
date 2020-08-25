@@ -6,4 +6,10 @@ You can invoke BayesW by calling hydra with the following flag
 
 `--mpibayes bayesWMPI`
 
+BayesW is using the same options as specified in the BayesRR-RC section. Additionally, BayesW has other options that have to be specified
+
 ## Options
+
+`--fail` specifies the failure file containing the individual level information about the failure indicators
+
+`--quad_points` specifies the number of quadrature points used for Adaptive Gauss-Hermite quadrature. Currently possible options are 3, 5 ,7, 9, 13, 15, 17, 25 quadrature points. More points yields greater precision but might take more time. 
