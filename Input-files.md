@@ -1,4 +1,4 @@
-# Input
+# Input files
 
 Hydra requires as input:
 
