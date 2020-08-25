@@ -22,7 +22,6 @@ Hydra's main output consists of a csv file with the model's hyper-parameters (va
 
 The two other main outputs are (1) a binary file with extension .bet, which stores the effect sizes per snp per sample, this file needs post processing in order to be amenable to downstream analyses and (2) a binary file with extension .cpn which stores the allocation to mixture per snp per sample, this file also needs post-processing in order to be amenable to downstream analyses, see [Extract-bet-cpn](https://github.com/medical-genomics-group/hydra/wiki/Extract-bet-cpn) for further information. 
 
-For a full list of output files and their usage see Hydra-output.
 
 ## Citing Hydra
 
