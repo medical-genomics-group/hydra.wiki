@@ -1,4 +1,4 @@
-## Binary output .bet and .cpn files
+## Extract results from .bet and .cpn 
 
 The two output files with extensions .bet and .cpn are in binary format. The .bet file contains the information about the sampled effect sizes and .cpn file contains the information about the mixture (or spike) that the marker has been allocated to. 
 
