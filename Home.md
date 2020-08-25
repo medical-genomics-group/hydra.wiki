@@ -14,7 +14,7 @@ Hydra has two main modes:
 
 - BayesW for grouped spike and slab Bayesian inference on survival analysis with Weibull likelihoods. Model allows using data from right censored phenotypes making it possible to analyse traits such as time-to-diagnosis or time-to-event. See [BayesW](https://github.com/medical-genomics-group/hydra/wiki/BayesW) for further details. 
 
-Before using any of the above models, it may be necessary to build a sparse index file if working with the sparse index or mixed representation. We also allow to split this sparse file in order to distribute in many computing nodes. See Preprocessing for further details.
+Before using any of the above models, it may be necessary to build a sparse index file if working with the sparse index or mixed representation. We also allow to split this sparse file in order to distribute in many computing nodes. See [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing) for further details.
 
 ## Hydra output
 
