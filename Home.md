@@ -1,6 +1,6 @@
 # Hydra
 
-Hydra is a high performance, parallel software for Bayesian inference of spike and slab models for linear regression and survival analysis in GWAS. It is written in C++ using extensive optimisations and code vectorisation. It relies on plink's .bed format, it allows to load all data into memory either as the original .bed representation (medium memory requirements and fast computation), sparse index representation(big memory requirements and very fast computation) and mixed representation (optimal memory requirements and fast computation).
+Hydra is a high performance, parallel software for Bayesian inference of spike and slab models for linear regression and survival analysis in GWAS. It is written in C++ using extensive optimisations and code vectorisation. It relies on plink's .bed format and it allows to load all data into memory either as the original .bed representation (medium memory requirements and fast computation), sparse index representation(big memory requirements and very fast computation) and mixed representation (optimal memory requirements and fast computation).
 
 ## Installing hydra
 
