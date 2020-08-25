@@ -8,7 +8,7 @@ We convert the binary files into long format with scripts that extract non-zero 
 
 - Scripts are located in https://github.com/medical-genomics-group/hydra/tree/master/postproc
 
-- Compile extraction scripts by `make`
+- Compile extraction scripts in `Makefile` by `make`
 
 - Wrapper scripts `extractBeta.sh` and `extractCpn.sh` takes five arguments: parsingFolder - folder where output will be saved, folder_name - folder name where the specific run will be stored, file_name - name of .bet/.cpn file for the run, THIN - thinning of the original chain, path - path to the files containing the runs.
 
