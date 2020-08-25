@@ -8,6 +8,8 @@ Hydra requires as input:
 
 - For BayesW, the first two columns are the same as for BayesRR. The third column contains the logarithm of the phenotype, which is not centered nor scaled.
 
+- For BayesW, an additional .fail file has to be specified. This file has the same length and ordering as the .fam file and it lists for each individual whether the event (failure) occurred at the end of the observation period or not. The file does not have a header and has only one column that has "1" for each individual with an event and "0" for each individual without an event.
+
 - Additional covariates (for example PCs, sex) can be included in the model in the .cov file. The .cov file expects the first two columns just as in the phenotype file and the remaining columns represent the model matrix of the covariates, separated by space. The .cov file does not have a header.
 
 - Models parameters, see BayesRR-RC and BayesW for further details.
