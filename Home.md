@@ -25,5 +25,7 @@ The two other main outputs are (1) a binary file with extension .bet, which stor
 
 ## Citing Hydra
 
+https://github.com/medical-genomics-group/hydra
+
 
 
