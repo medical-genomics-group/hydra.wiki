@@ -18,11 +18,11 @@ You can invoke BayesRR by calling hydra with the following flag
 
 `--groupPriorsFile <group priors file>` In case the default priors over the hyper-parameters need to be changed, the format should be of a text file with as many lines as there are groups.
 
-`--sparse-sync` Not available for BayesW.
+`--sparse-sync` Experimental, sparse format for MPI messages. Optional.
 
-`--bed-sync` Not available for BayesW.
+`--bed-sync` Experimental, bed format for MPI messages. Optional
 
-`--threshold-fnz` Not available for BayesW.
+`--threshold-fnz` MAF threshold to separate between sparse index representation (below) and .bed format representation. Default is 0.06
 
 `--bfile` Input data as .bed file, you need to specify the file name without the .bed extension. 
 
@@ -37,7 +37,7 @@ You can invoke BayesRR by calling hydra with the following flag
 
 `--sparse-dir` Directory of sparse files for input. 
 
-`--sparse-basename` Name of input sparse files. 
+`--sparse-basename` Name of input sparse files. Only applicable if sparse files were generated generated beforehand 
 
 `--number-markers` Number of markers. If specified lower than in .bim file then the corresponding first markers will be used. 
 
@@ -53,7 +53,7 @@ You can invoke BayesRR by calling hydra with the following flag
 
 `--thin` Step at which output writing to output occurs.
 
-`--save` Indicates when to save the chain samples to a tarball (back-up).
+`--save` Indicates when to save the chain samples to a tarball (back-up). Chains can be restarted only from save points, and only the latest save point is stored on disk.
 
 `--seed` Seed for the random number generator. 
 
