@@ -23,9 +23,18 @@ mv hydra-master hydra
 
 # Compile
 
+## Using cmake
 You can compile by using CMake, create a directory (i.e build in the same directory as hydra):
 
 cd build
 cmake  -DCMAKE_BUILD_TYPE=Release ../hydra
 make
 You should obtain the executable hydra in src folder.
+
+### Using make
+
+There is a Makefile in ./src/, that can be invoked by
+cd ./src
+make
+
+*For the moment hydra is only available in architectures AVX2 and AVX512*
