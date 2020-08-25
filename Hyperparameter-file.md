@@ -1,4 +1,4 @@
-# .csv output file
+## .csv output file
 
 For BayesRR-RC, the .csv file contains per sample : 
 
