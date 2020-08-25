@@ -10,7 +10,7 @@ Hydra is best supported by intel compilers on AVX >=2 architectures, in a single
 
 Hydra has two main modes:
 
-- BayesRR for grouped spike and slab Bayesian linear regression with finite mixture slabs. This model outperforms traditional GWAS in its power to detect small effect sizes (potential causal variants) while adjusting for potential biases from strong LD between SNPs, additionally it allows to convey prior biological information into our model in the form of group annotations. A BayesRR model with only one group and 4 mixtures is equivalent to the BayesR model. See BayesRR for usage and further details.
+- BayesRR-RC for grouped spike and slab Bayesian linear regression with finite mixture slabs. This model outperforms traditional GWAS in its power to detect small effect sizes (potential causal variants) while adjusting for potential biases from strong LD between SNPs, additionally it allows to convey prior biological information into our model in the form of group annotations. A BayesRR-RC model with only one group and 4 mixtures is equivalent to the BayesR model. See BayesRR for usage and further details.
 
 - BayesW for grouped spike and slab Bayesian inference on survival analysis with Weibull likelihoods. See BayesW for further details.
 
@@ -18,7 +18,7 @@ Before using any of the above models, it may be necessary to build a sparse inde
 
 ## Hydra output
 
-Hydra's main output consists of a csv file with the model's hyper-parameters (variance explained by group, residuals variance, heritability and markers in the model per sample). Each column of the file represents an hyper parameter and each row a posterior sample. See Hyperparameter-csv for further info. The other main output is a binary file with extension .bet, which stores the effect sizes per snp per sample, this file needs post processing in order to be amenable to downstream analyses, see Effects-bet for further information.
+Hydra's main output consists of a csv file with the model's hyper-parameters (variance explained by group, residuals variance, heritability and markers in the model per sample). Each column of the file represents an hyper parameter and each row a posterior sample. See Hyperparameter-csv for further info. The two other main outputs are (1) a binary file with extension .bet, which stores the effect sizes per snp per sample, this file needs post processing in order to be amenable to downstream analyses, see Effects-bet-cpn for further information and (2) a binary file with extension .cpn which stores the allocation to mixture per snp per sample, this file also needs post-processing in order to be amenable to downstream analyses, see see Effects-bet-cpn.
 
 For a full list of output files and their usage see Hydra-output.
 
