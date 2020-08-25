@@ -6,7 +6,7 @@ We convert the binary files into long format (iteration | SNP index | beta/mixtu
 
 ##Steps
 
--- Scripts are located in https://github.com/medical-genomics-group/hydra/tree/master/postproc
+- Scripts are located in https://github.com/medical-genomics-group/hydra/tree/master/postproc
 
-Compile files by 
-`make`
+- Compile files by `make`
+
