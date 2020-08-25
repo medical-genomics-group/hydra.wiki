@@ -10,6 +10,6 @@ We convert the binary files into long format with scripts that extract non-zero 
 
 - Compile extraction scripts by `make`
 
-- Wrapper scripts extractBeta.sh and extractCpn.sh takes five arguments: parsingFolder - folder where output will be saved, folder_name - folder name where the specific run will be stored, file_name - name of .bet/.cpn file for the run, THIN -  thinning of the original chain, path - path to the files containing the runs.
+- Wrapper scripts `extractBeta.sh` and `extractCpn.sh` takes five arguments: parsingFolder - folder where output will be saved, folder_name - folder name where the specific run will be stored, file_name - name of .bet/.cpn file for the run, THIN - thinning of the original chain, path - path to the files containing the runs.
 
 - Final long format is "iteration | SNP index | beta/mixture" and the output only contains non-zero effect size estimates and their corresponding mixture allocations.
