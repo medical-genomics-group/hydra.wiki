@@ -12,7 +12,10 @@ Hydra requires as input:
 
 - Additional covariates (for example PCs, sex) can be included in the model in the .cov file. The .cov file expects the first two columns just as in the phenotype file and the remaining columns represent the model matrix of the covariates, separated by space. The .cov file does not have a header.
 
-- Models parameters, see BayesRR-RC and BayesW for further details.
+- Models parameters, see [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) and [BayesW](https://github.com/medical-genomics-group/hydra/wiki/BayesW) for further details.
 
-# Setting genotype files
+
+# Example 
+
+
 
