@@ -12,7 +12,7 @@ Hydra has two main modes:
 
 - BayesRR-RC for grouped spike and slab Bayesian linear regression with finite mixture slabs. This model outperforms traditional GWAS in its power to detect small effect sizes (potential causal variants) while adjusting for potential biases from strong LD between SNPs, additionally it allows to convey prior biological information into our model in the form of group annotations. A BayesRR-RC model with only one group and 4 mixtures is equivalent to the BayesR model. See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for usage and further details.
 
-- BayesW for grouped spike and slab Bayesian inference on survival analysis with Weibull likelihoods. See [BayesW](https://github.com/medical-genomics-group/hydra/wiki/BayesW) for further details.
+- BayesW for grouped spike and slab Bayesian inference on survival analysis with Weibull likelihoods. Model allows using data from right censored phenotypes making it possible to analyse traits such as time-to-diagnosis or time-to-event. See [BayesW](https://github.com/medical-genomics-group/hydra/wiki/BayesW) for further details. 
 
 Before using any of the above models, it may be necessary to build a sparse index file if working with the sparse index or mixed representation. We also allow to split this sparse file in order to distribute in many computing nodes. See Preprocessing for further details.
 
