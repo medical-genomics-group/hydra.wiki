@@ -1,6 +1,6 @@
-##.csv output file
+## .csv output files
 
-For BayesRR-RC, the .csv file contains per sample : 
+For **BayesRR-RC**, the .csv file contains per sample : 
 
 - iteration number
 - number of groups
@@ -12,7 +12,7 @@ For BayesRR-RC, the .csv file contains per sample :
 - number of mixtures
 - prior inclusion probability per mixture per group
 
-For BayesW, the .csv file contains per sample : 
+For **BayesW**, the .csv file contains per sample : 
 
 - iteration number
 - mu
