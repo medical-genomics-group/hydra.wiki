@@ -15,7 +15,6 @@ Hydra requires as input:
 - Models parameters, see [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) and [BayesW](https://github.com/medical-genomics-group/hydra/wiki/BayesW) for further details.
 
 
-# Example 
 
 
 
