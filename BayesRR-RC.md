@@ -1,6 +1,6 @@
-# BayesRR
+# BayesRR-RC
 
-BayesRR is a Bayesian linear regression model with spike and slab prior over effect sizes, effects are grouped in groups, each group with its own set of hyper-parameters. 
+BayesRR-RC is a Bayesian linear regression model with spike and slab prior over effect sizes, effects are grouped in groups, each group with its own set of hyper-parameters. 
 
 You can invoke BayesRR by calling hydra with the following flag
 
