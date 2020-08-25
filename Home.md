@@ -18,7 +18,7 @@ Before using any of the above models, it may be necessary to build a sparse inde
 
 ## Hydra output
 
-Hydra's main output consists of a csv file with the model's hyper-parameters (variance explained by group, residuals variance, heritability and markers in the model per sample). Each column of the file represents an hyper parameter and each row a posterior sample. See Hyperparameter-csv for further info. The two other main outputs are (1) a binary file with extension .bet, which stores the effect sizes per snp per sample, this file needs post processing in order to be amenable to downstream analyses, see Effects-bet-cpn for further information and (2) a binary file with extension .cpn which stores the allocation to mixture per snp per sample, this file also needs post-processing in order to be amenable to downstream analyses, see see Effects-bet-cpn.
+Hydra's main output consists of a csv file with the model's hyper-parameters (variance explained by group, residuals variance, heritability and markers in the model per sample). Each column of the file represents an hyper parameter and each row a posterior sample. See Hyperparameter-csv for further info. The two other main outputs are (1) a binary file with extension .bet, which stores the effect sizes per snp per sample, this file needs post processing in order to be amenable to downstream analyses and (2) a binary file with extension .cpn which stores the allocation to mixture per snp per sample, this file also needs post-processing in order to be amenable to downstream analyses, see Effects-bet-cpn for further information. 
 
 For a full list of output files and their usage see Hydra-output.
 
