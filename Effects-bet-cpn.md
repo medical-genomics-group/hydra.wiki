@@ -8,5 +8,7 @@ We convert the binary files into long format (iteration | SNP index | beta/mixtu
 
 - Scripts are located in https://github.com/medical-genomics-group/hydra/tree/master/postproc
 
-- Compile files by `make`
+- Compile extraction scripts by `make`
+
+- Wrapper script extractBeta.sh takes five arguments: parsingFolder - folder where output will be saved, folder_name - folder name where the specific run will be stored, file_name - name of .bet file for the run, THIN -  thinning of the original chain, path - path to the files containing the runs.
 
