@@ -1,10 +1,11 @@
-This tutorial describes how to use `hydra` to run BayesRR-RC and BayesW. We will outline how to :
+This tutorial describes how to use `hydra` to run BayesRR-RC and BayesW. To install `hydra` please follow the instructions in : [Requirements and installation](https://github.com/medical-genomics-group/hydra/wiki/Requirements-and-Installation).
+
+Here, we will outline how to :
 
 1. generate sparse data
 2. run BayesRR-RC or BayesW
 3. convert the output binary files to long format
 4. summarise the posterior estimates to get the SNP heritability
-
 **Dataset**
 
 You will find a simulated `.bed/.bim/.fam` fileset with 2,000 markers and 200 individuals in `hydra/example`. 
@@ -15,4 +16,22 @@ We simulated two different phenotypes in `normal.phen` and `weibull.phen` drawin
 
 
 ### Generate sparse data
+
+If you are dealing with large datasets, we build a sparse index file that can be used with the sparse index or mixed representation options to decrease the RAM memory footprint. Let's preprocess our dummy test dataset ! 
+
+You can preprocess the `.bed/.bim/.fam` fileset with the command : 
+
+`src/hydra \
+ --bed-to-sparse \
+ --bfile example/dummy_test_M2000_N200 \
+ --pheno example/normal.phen \
+ --blocks-per-rank 4 \
+ --sparse-dir example \
+ --sparse-dummy_test_M2000_N200`
+
+Options are described in [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing).
+
+
+
+
 
