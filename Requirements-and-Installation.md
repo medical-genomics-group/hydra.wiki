@@ -1,7 +1,7 @@
 For the moment the software is is only available in architectures **AVX2** and **AVX512** and is compatible with **gcc** and **intel** compilers, we are working to make it compatible with clang.
 
 
-### Install prerequisites
+## Install prerequisites
 
 The software has some pre-requisites to be installed.   
 
@@ -16,7 +16,7 @@ sudo apt-get install libeigen3-dev libboost-all-dev
 ```
 
 
-### Clone or download
+## Clone or download
 
 Clone
 
@@ -33,7 +33,7 @@ mv hydra-master hydra
 ```
 
 
-### Compile
+## Compile
 
 You can compile by simply using make :
 
