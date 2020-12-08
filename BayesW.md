@@ -6,7 +6,7 @@ BayesW can be for example be used to analyse time-to-event phenotypes (time-to-m
 
 Additionally the method can be used to analyse time-to-diagnosis traits where the usual alternative would be to treat the phenotypes as cases and controls. With BayesW, all individuals without a diagnosis are marked as censored with the phenotype corresponding to the last time without an event and individuals with a diagnosis are marked as uncensored with the phenotype showing the time of the diagnosis. This approach can achieve higher power compared to case-control approach, especially if the number of cases is rather large.
 
-You can invoke BayesW by calling hydra with the following flag
+You can invoke BayesW by calling `hydra` with the following flag
 
 `--mpibayes bayesWMPI`
 
