@@ -7,8 +7,14 @@ This tutorial describes how to use `hydra` to run BayesRR-RC and BayesW. We will
 
 ### Data
 
-You will find a simulated `.bed/.bim/.fam` fileset with 2,000 markers and 200 individuals in `hydra/example`. For this tutorial, we simulated two different phenotypes drawing effect sizes from (1) a normal distribution and (2) a Weibull distribution. In both cases, we randomly selected 20 markers as causal variants and the genetic variance is 0.5.
+You will find a simulated `.bed/.bim/.fam` fileset with 2,000 markers and 200 individuals in `hydra/example`. 
 
+We simulated two different phenotypes in `normal.phen` and `weibull.phen` drawing effect sizes from (1) a normal distribution and (2) a Weibull distribution. 
 
+For (1) we partitioned the genetic variance across three groups with specific group variances : `a1 = 0.2`, `a2 = 0.3` and `a3 = 0`. The total variance attributed to markers is 0.5. 
+
+For (2) ... 
+
+In both cases, we randomly selected 20 markers as causal variants that can be found in `normal.beta` and `weibull.beta`. 
 
 ###
