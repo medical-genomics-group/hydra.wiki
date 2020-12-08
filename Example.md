@@ -27,10 +27,12 @@ You can preprocess the `.bed/.bim/.fam` fileset with the command :
 ` --pheno example/normal.phen`\
 ` --blocks-per-rank 4`\
 ` --sparse-dir example`\
-` --sparse-dummy_test_M2000_N200`
+` --sparse-basename dummy_test_M2000_N200`
 
-Options are described in [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing).
+This will generate sparse output files as `example/dummy_test_M2000_N200.{ss1, sl1, si1, ss2, sl2, si2}`. Options are described in [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing).
 
+
+### Run BayesRR-RC and BayesW
 
 
 
