@@ -12,7 +12,7 @@ You will find a simulated `.bed/.bim/.fam` fileset with 2,000 markers and 200 in
 
 **Phenotypes**
 
-We simulated two different phenotypes in `normal.phen` and `weibull.phen` drawing effect sizes from (1) a normal distribution and (2) a Weibull distribution. For (1) we partitioned the genetic variance across three groups with specific group variances : `a1 = 0.2`, `a2 = 0.3` and `a3 = 0`. For (2) ... In both cases, we randomly selected 20 markers as causal variants that can be found in `normal.beta` and `weibull.beta`. The genetic values simulated are in `normal.h2` and `weibull.h2`.
+We simulated two different phenotypes in `normal.phen` and `weibull.phen` drawing effect sizes from (1) a normal distribution and (2) a Weibull distribution. For (1) we partitioned the genetic variance across two groups with specific group variances : `a1 = 0.2` and `a2 = 0.3`. For (2) ... In both cases, we randomly selected 20 markers as causal variants that can be found in `normal.beta` and `weibull.beta`. The genetic values simulated are in `normal.h2` and `weibull.h2`.
 
 
 ### Generate sparse data
@@ -21,13 +21,13 @@ If you are dealing with large datasets, we build a sparse index file that can be
 
 You can preprocess the `.bed/.bim/.fam` fileset with the command : 
 
-`src/hydra \
- --bed-to-sparse \
- --bfile example/dummy_test_M2000_N200 \
- --pheno example/normal.phen \
- --blocks-per-rank 4 \
- --sparse-dir example \
- --sparse-dummy_test_M2000_N200`
+`src/hydra`\
+` --bed-to-sparse`\
+` --bfile example/dummy_test_M2000_N200`\
+` --pheno example/normal.phen`\
+` --blocks-per-rank 4`\
+` --sparse-dir example`\
+` --sparse-dummy_test_M2000_N200`
 
 Options are described in [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing).
 
