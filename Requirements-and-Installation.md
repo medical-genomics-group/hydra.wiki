@@ -35,7 +35,7 @@ mv hydra-master hydra
 
 ### 3. Compile
 
-There is a Makefile that can be invoked by :
+You can compile by simply using make :
 
 ```
 cd hydra/src
