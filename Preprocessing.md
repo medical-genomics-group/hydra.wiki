@@ -12,7 +12,7 @@ You can invoke preprocessing by calling hydra with the following flag :
 
 `--pheno` Input phenotype file.
 
-`--blocks-per-rank`
+`--blocks-per-rank` 
 
 `--sparse-dir` Directory of sparse files for output.
 
@@ -21,4 +21,10 @@ You can invoke preprocessing by calling hydra with the following flag :
 
 ## Example
 
-`~/hydra/src/hydra --bed-to-sparse --bfile ukb_chr2_N_QC --pheno data.phen --blocks-per-rank 4 --sparse-dir . --sparse-dirukb_chr2_N_QC`
+`src/hydra \
+ --bed-to-sparse \
+ --bfile example/dummy_test_M2000_N200 \
+ --pheno example/normal.phen \
+ --blocks-per-rank 4 \
+ --sparse-dir example \
+ --sparse-dummy_test_M2000_N200`
