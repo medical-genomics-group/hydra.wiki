@@ -13,10 +13,10 @@ We convert the **binary files** to **long format** with scripts that extract non
 
 - Wrapper scripts `extractBeta.sh` and `extractCpn.sh` take five arguments: 
 
-     1.`parsingFolder` - folder where output will be saved.  
-     2.`folder_name` - folder name where the specific run will be stored
-     3.`file_name` - name of .bet/.cpn file for the run
-     4.`THIN` - thinning of the original chain
-     5.`path` - path to the files containing the runs
+1. `parsingFolder` - folder where output will be saved.  
+1. `folder_name` - folder name where the specific run will be stored
+1. `file_name` - name of .bet/.cpn file for the run
+1. `THIN` - thinning of the original chain
+1. `path` - path to the files containing the runs
 
-- Final output give the beta effect sizes in a long format where columns 1 to 3 are : "iteration | SNP index | beta/mixture". The output only contains non-zero effect size estimates and their corresponding mixture allocations. 
+- Final output gives the beta effect size or mixture allocation in a long format where columns 1 to 3 are : `iteration` | `SNP index` | `beta/mixture`. The output only contains non-zero effect size estimates and their corresponding mixture allocations. 
