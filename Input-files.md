@@ -1,6 +1,6 @@
 # Input files
 
-Hydra requires as input:
+`hydra` requires as input:
 
 - A genotype, it can be either a plink .bed file or a previously hydra's own sparse index file. Also required are the corresponding .fam (individuals id) an .bim files (snp ids). 
 
