@@ -1,4 +1,4 @@
-_For the moment the software is is only available in architectures AVX2 and AVX512 and is compatible with gcc and intel compilers, we are working to make it compatible with clang._
+For the moment the software is is only available in architectures **AVX2** and **AVX512** and is compatible with **gcc** and **intel** compilers, we are working to make it compatible with clang.
 
 
 ### 1. Install prerequisites
