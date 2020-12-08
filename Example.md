@@ -36,9 +36,14 @@ This will generate sparse output files as `example/dummy_test_M2000_N200.{ss1, s
 
 ### 2. Running the models
 
+
 If you wish to run **BayesRR-RC** ...
 
 
 If you wish to run **BayesW** ...
 
 
+
+### 3. Getting the long format files
+
+### 4. Summarising the posterior distribution
