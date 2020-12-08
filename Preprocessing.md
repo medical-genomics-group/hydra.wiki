@@ -12,7 +12,7 @@ You can invoke preprocessing by calling hydra with the following flag :
 
 `--pheno` Input phenotype file.
 
-`--blocks-per-rank` How many blocks of markers each MPI process should use to preprocess the data.
+`--blocks-per-rank` Specifies how many blocks of markers each MPI process will use to preprocess the data.
 
 `--sparse-dir` Directory of sparse files for output.
 
