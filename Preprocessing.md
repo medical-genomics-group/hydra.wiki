@@ -2,7 +2,7 @@
 
 To decrease the RAM memory footprint, we build a sparse index file that can be used with the sparse index or mixed representation options and split the data to multiples compute nodes.
 
-You can invoke preprocessing by calling hydra with the following flag :
+You can invoke preprocessing by calling `hydra` with the following flag :
 
 `--bed-to-sparse`
 
