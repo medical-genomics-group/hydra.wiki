@@ -1,40 +1,45 @@
-# Install prerequisites
+_For the moment the software is is only available in architectures AVX2 and AVX512 and is compatible with gcc and intel compilers, we are working to make it compatible with clang._
 
-The software has some pre-requisites to be installed.
 
-eigen (http://eigen.tuxfamily.org/index.php?title=Main_Page)
-boost (https://www.boost.org/)
-cmake (https://cmake.org/)
+### 1. Install prerequisites
+
+The software has some pre-requisites to be installed.   
+
+eigen (http://eigen.tuxfamily.org/index.php?title=Main_Page)   
+boost (https://www.boost.org/)   
 
 these can be easily installed in Linux:
 
-sudo apt-get install libeigen3-dev libboost-all-dev cmake 
+```
+sudo apt-get install libeigen3-dev libboost-all-dev 
 
-# Clone or download
+```
+
+
+### 2. Clone or download
 
 Clone
 
-git clone https://github.com/medical-genomics-group/hydra.git
+```
+git clone https://github.com/medical-genomics-group/hydra
+```
+
 or Download
 
+```
 wget https://github.com/medical-genomics-group/hydra/archive/master.zip
 unzip master.zip
 mv hydra-master hydra
+```
 
-# Compile
 
-## Using cmake
-You can compile by using CMake, create a directory (i.e build in the same directory as hydra):
+### 3. Compile
 
-cd build
-cmake  -DCMAKE_BUILD_TYPE=Release ../hydra
+There is a Makefile that can be invoked by :
+
+```
+cd hydra/src
 make
+```
+
 You should obtain the executable hydra in src folder.
-
-### Using make
-
-There is a Makefile in ./src/, that can be invoked by
-cd ./src
-make
-
-*For the moment hydra is only available in architectures AVX2 and AVX512*
