@@ -21,4 +21,4 @@ You can invoke preprocessing by calling hydra with the following flag :
 
 ## Example
 
-`src/hydra --bed-to-sparse --bfile example/dummy_test_M2000_N200 --pheno example/normal.phen --blocks-per-rank 4 --sparse-dir example --sparse-dummy_test_M2000_N200`
+`src/hydra --bed-to-sparse --bfile example/dummy_test_M2000_N200 --pheno example/normal.phen --blocks-per-rank 4 --sparse-dir example --sparse-basename dummy_test_M2000_N200`
