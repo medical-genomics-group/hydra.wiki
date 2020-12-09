@@ -14,7 +14,7 @@ You will find a simulated `.bed/.bim/.fam` fileset with 2,000 markers and 200 in
 
 **Phenotypes**
 
-We simulated two different phenotypes in `normal.phen` and `weibull.phen` drawing effect sizes from (1) a Normal distribution and (2) a Weibull distribution. For (1) we partitioned the genetic variance across two groups with specific group variances : `a1 = 0.2` and `a2 = 0.3`. For (2) ... In both cases, we randomly selected 20 markers as causal variants that can be found in `normal.beta` and `weibull.beta`. The genetic values simulated are in `normal.h2` and `weibull.h2`.
+We simulated two different phenotypes in `normal.phen` and `weibull.phen` drawing effect sizes from (1) a Normal distribution and (2) a Weibull distribution. For (1) we partitioned the genetic variance across two groups with specific group variances : `a1 = 0.2` and `a2 = 0.3` indexed in `normal.annot`. For (2) ... In both cases, we randomly selected 20 markers as causal variants that can be found in `normal.beta` and `weibull.beta`. The genetic values simulated are in `normal.h2` and `weibull.h2`.
 
 
 **1. Generating sparse data**
@@ -36,9 +36,11 @@ This will generate sparse output files as `example/dummy_test_M2000_N200.{ss1, s
 
 **2. Running the models**
 
-To run **BayesRR-RC** you will need to add MAF and LD groups to each of your annotation. In this example, we created 6 MAF-LD groups per annotation with terciles of MAF each split into two groups based on median LD score within each MAF tercile, giving a total of 12 groups. You can compute the LD scores using [gcta](https://cnsgenomics.com/software/gcta/#ComputingLDscores) to create your own MAF-LD groups. 
+To run **BayesRR-RC** you will need to add MAF and LD groups to each of your annotation. In this example, we created 4 MAF-LD groups per annotation with two groups based on median of MAF each split into two groups based on median LD score within each MAF group, giving a total of 8 MAF-LD-annotation groups. You can compute the LD scores using [gcta](https://cnsgenomics.com/software/gcta/#ComputingLDscores) to create your own MAF-LD groups.
 
-In `normal.group` each line represents a SNP and contains an integer from 0 to 11 indicating to which group each SNP belongs. It is very important that the SNP order matches the SNP order in the `.bim` file. In `normal.mS` you will find a matrix of slab variances. Here, each group has it's own set of mixtures separated by a semi-colon with mixture `1 = 0.0001`, `2 = 0.001`, `3 = 0.01`, `4 = 0.1`.
+In `normal.group` each line represents a SNP and contains an integer from 0 to 11 indicating to which group each SNP belongs. It is very important that the SNP order matches the SNP order in the `.bim` file. 
+
+In `normal.mS` you will find a matrix of slab variances with `0.0001,0.001,0.01,0.1` repeated 12 times. Here, each group has it's own set of mixtures separated by a semi-colon with mixture `1 = 0.0001`, `2 = 0.001`, `3 = 0.01`, `4 = 0.1`.
 
 Once you have these two files ready, you can run BayesRR-RC with the command : 
 
