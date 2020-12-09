@@ -44,9 +44,24 @@ In `normal.mS` you will find a matrix of slab variances with `0.0001,0.001,0.01,
 
 Once you have these two files ready, you can run BayesRR-RC with the command : 
 
+`src/hydra`\
+`--number-individuals 200`\
+`--number-markers 2000`\
+`--mpibayes bayesMPI`\
+`--pheno example/normal.phen`\
+`--chain-length 5001`\
+`--thin 5`\
+`--mcmc-out-dir example/out`\
+`--mcmc-out-name dummy_test_bayesRR_RC`\
+`--shuf-mark 1`\
+`--sync-rate 1`\
+`--sparse-dir example`\
+`--sparse-basename dummy_test_M2000_N200`\
+`--sparse-sync`\
+`--groupIndexFile example/normal.group`\
+`--groupMixtureFile example/normal.mS`
 
-
-
+See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options.
 
 If you wish to run **BayesW** ...
 
