@@ -12,7 +12,7 @@ You can invoke BayesRR by calling `hydra` with the following flag
 
 `--mS <matrix of slab variances>` Matrix of mixture slab variances, the format should be of comma-separated positive real numbers for each group and a semi-colon to indicate the next set of mixtures belong to the next group. For example `--mS 0.01,0.1;0.1,1` indicates two groups, the first group with priors `0.01,0.1` and the second group `0.1,1`
 
-`--groupIndexFile <group index file>` text file, where each line represents a SNP, and contains an integer from 0 to Number of groups - 1. This file tells the algorithm to which group each SNP belongs, our indexing starts at 0, this being the first group, the second group being group 1 and so forth. The file must have the same order as the `.bim` file.  
+`--groupIndexFile <group index file>` text file, where each line represents a SNP, and contains an integer from 0 to Number of groups - 1. This file tells the algorithm to which group each SNP belongs, our indexing starts at 0, this being the first group, the second group being group 1 and so forth. The file must have the same SNP order as the `.bim` file.  
 
 `--groupMixtureFile <group mixture file>` In cases were there are many groups, its more practical to provide a file with the matrix of slab variances. This is a text file that follows the same convention as the `--mS` option: comma-separated positive real numbers for each group and a semi-colon to indicate the next set of mixtures belong to the next group. For example `--mS 0.01,0.1;0.1,1` indicates two groups, the first group with priors `0.01,0.1` and the second group `0.1,1`
 
