@@ -61,7 +61,8 @@ Once you have these two files ready, you can run BayesRR-RC with the command :
 `--groupIndexFile example/normal.group`\
 `--groupMixtureFile example/normal.mS`
 
-You can check our [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) page for details and further options.
+You should now have : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. See[BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options. You can also read the **Outputs** section in [Home](https://github.com/medical-genomics-group/hydra/wiki).
+
 
 If you wish to run **BayesW** ...
 
