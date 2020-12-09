@@ -56,7 +56,7 @@ src/hydra \
 --pheno example/normal.phen \
 --chain-length 5001 \
 --thin 5 \
---mcmc-out-dir example/out \
+--mcmc-out-dir example/out_bayesRR_RC \
 --mcmc-out-name dummy_test_bayesRR_RC \
 --shuf-mark 1 \
 --sync-rate 1 \
@@ -79,14 +79,19 @@ If you wish to run **BayesW** ...
 
 We will now extract the beta estimates from the `.bet` binary file. To do so, we need to convert the binary file to long format as described in [Extract bet cpn](https://github.com/medical-genomics-group/hydra/wiki/Extract-bet-cpn).
 
-First, we need to compile extraction script in `postproc`: 
+First, you need to compile extraction script in `postproc`: 
 
 ```
 cd postproc
 make
 ```
 
+Second, you can run `extractBeta.sh` as follows : 
 
+```
+cd ..
+./postproc/extractBeta.sh example long_formats dummy_test_bayesRR_RC 5 example/out_bayesRR_RC
+```
 
 
 
