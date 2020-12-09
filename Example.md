@@ -36,11 +36,11 @@ This will generate sparse output files as `example/dummy_test_M2000_N200.{ss1, s
 
 **2. Running the models**
 
-To run **BayesRR-RC** you will need to add MAF and LD groups to each of your annotation. In this example, we created 4 MAF-LD groups per annotation with two groups based on median of MAF each split into two groups based on median LD score, giving a total of 8 MAF-LD-annotation groups. You can compute the LD scores using [gcta](https://cnsgenomics.com/software/gcta/#ComputingLDscores) to create your own MAF-LD groups.
+To run **BayesRR-RC** with annotation `a1` and `a2`, you will need two file : 
 
-In `normal.group` each line represents a SNP and contains an integer from 0 to 11 indicating to which group each SNP belongs. It is very important that the SNP order matches the SNP order in the `.bim` file. 
+1. `normal.group` where each line represents a SNP and contains an integer from 0 to 1 indicating to which group each SNP belongs. It is very important that the SNP order matches the SNP order in the `.bim` file. 
 
-In `normal.mS` you will find a matrix of slab variances with `0.0001,0.001,0.01,0.1` repeated 8 times. Here, each group has it's own set of mixtures separated by a semi-colon with mixture `1 = 0.0001`, `2 = 0.001`, `3 = 0.01`, `4 = 0.1`.
+2. `normal.mS` where you will find a matrix of slab variances with `0.0001,0.001,0.01,0.1` repeated 2 times. Here, each group has it's own set of mixtures separated by a semi-colon with mixture `1 = 0.0001`, `2 = 0.001`, `3 = 0.01`, `4 = 0.1`.
 
 Once you have these two files ready, you can run BayesRR-RC with the command : 
 
