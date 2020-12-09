@@ -23,13 +23,15 @@ If you are dealing with large datasets, we build a sparse index file that can be
 
 You can preprocess the `.bed/.bim/.fam` fileset with the command : 
 
-`src/hydra`\
-` --bed-to-sparse`\
-` --bfile example/dummy_test_M2000_N200`\
-` --pheno example/normal.phen`\
-` --blocks-per-rank 4`\
-` --sparse-dir example`\
-` --sparse-basename dummy_test_M2000_N200`
+```
+src/hydra \
+--bed-to-sparse \
+--bfile example/dummy_test_M2000_N200 \
+--pheno example/normal.phen \
+--blocks-per-rank 4 \
+--sparse-dir example \
+--sparse-basename dummy_test_M2000_N200
+```
 
 This will generate sparse output files as `example/dummy_test_M2000_N200.{ss1, sl1, si1, ss2, sl2, si2}`. Options are described in [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing).
 
@@ -46,30 +48,46 @@ If you want to create your own annotations, we recommend adding MAF-LD groups as
 
 Then you can use the command : 
 
-`src/hydra`\
-`--number-individuals 200`\
-`--number-markers 2000`\
-`--mpibayes bayesMPI`\
-`--pheno example/normal.phen`\
-`--chain-length 5001`\
-`--thin 5`\
-`--mcmc-out-dir example/out`\
-`--mcmc-out-name dummy_test_bayesRR_RC`\
-`--shuf-mark 1`\
-`--sync-rate 1`\
-`--sparse-dir example`\
-`--sparse-basename dummy_test_M2000_N200`\
-`--sparse-sync`\
-`--groupIndexFile example/normal.group`\
-`--groupMixtureFile example/normal.mS`
+```
+src/hydra \
+--number-individuals 200 \
+--number-markers 2000 \
+--mpibayes bayesMPI \
+--pheno example/normal.phen \
+--chain-length 5001 \
+--thin 5 \
+--mcmc-out-dir example/out \
+--mcmc-out-name dummy_test_bayesRR_RC \
+--shuf-mark 1 \
+--sync-rate 1 \
+--sparse-dir example \
+--sparse-basename dummy_test_M2000_N200 \
+--sparse-sync \
+--groupIndexFile example/normal.group \
+--groupMixtureFile example/normal.mS
+```
 
-You should now have : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options. You can also read the **Outputs** section in [Home](https://github.com/medical-genomics-group/hydra/wiki).
+You should now have : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. 
 
+See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options. You can also read the **Outputs** section in [Home](https://github.com/medical-genomics-group/hydra/wiki).
 
+###
 If you wish to run **BayesW** ...
 
 
-
 **3. Getting the long format files**
+
+We will now extract the beta estimates from the `.bet` binary file. To do so, we need to convert the binary file to long format as described in [Extract bet cpn](https://github.com/medical-genomics-group/hydra/wiki/Extract-bet-cpn).
+
+First, we need to compile extraction script in `postproc`: 
+
+```
+cd postproc
+make
+```
+
+
+
+
 
 **4. Summarising the posterior distribution**
