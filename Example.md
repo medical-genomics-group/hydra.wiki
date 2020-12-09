@@ -10,7 +10,7 @@ Here, we will outline how to :
 
 **Dataset**
 
-You will find a simulated `.bed/.bim/.fam` fileset with 2,000 markers and 200 individuals in `hydra/example`. 
+You will find a simulated `.bed/.bim/.fam` fileset with 2,010 markers and 200 individuals in `hydra/example`. 
 
 **Phenotypes**
 
@@ -26,11 +26,11 @@ You can preprocess the `.bed/.bim/.fam` fileset with the command :
 ```
 src/hydra \
 --bed-to-sparse \
---bfile example/dummy_test_M2000_N200 \
+--bfile example/dummy_test_M2000_N200_mac5 \
 --pheno example/normal.phen \
 --blocks-per-rank 4 \
 --sparse-dir example \
---sparse-basename dummy_test_M2000_N200
+--sparse-basename dummy_test_M2000_N200_mac5
 ```
 
 This will generate sparse output files as `example/dummy_test_M2000_N200.{ss1, sl1, si1, ss2, sl2, si2}`. Options are described in [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing).
@@ -51,7 +51,7 @@ Then you can use the command :
 ```
 src/hydra \
 --number-individuals 200 \
---number-markers 2000 \
+--number-markers 2010 \
 --mpibayes bayesMPI \
 --pheno example/normal.phen \
 --chain-length 5001 \
@@ -61,7 +61,7 @@ src/hydra \
 --shuf-mark 1 \
 --sync-rate 1 \
 --sparse-dir example \
---sparse-basename dummy_test_M2000_N200 \
+--sparse-basename dummy_test_M2000_N200_mac5 \
 --sparse-sync \
 --groupIndexFile example/normal.group \
 --groupMixtureFile example/normal.mS
@@ -75,7 +75,7 @@ See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC
 If you wish to run **BayesW** ...
 
 
-**3. Getting the long format files**
+**3. Convert binary files to long format**
 
 We will now extract the beta estimates from the `.bet` binary file. To do so, we need to convert the binary file to long format as described in [Extract bet cpn](https://github.com/medical-genomics-group/hydra/wiki/Extract-bet-cpn).
 
