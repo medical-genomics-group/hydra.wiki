@@ -61,7 +61,7 @@ Once you have these two files ready, you can run BayesRR-RC with the command :
 `--groupIndexFile example/normal.group`\
 `--groupMixtureFile example/normal.mS`
 
-See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options.
+You can check our [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) page for details and further options.
 
 If you wish to run **BayesW** ...
 
