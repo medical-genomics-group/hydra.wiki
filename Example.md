@@ -42,6 +42,8 @@ To run **BayesRR-RC** with annotations `a1` and `a2`, you will need two file loc
 
 2. `normal.mS` where you will find a matrix of slab variances with `0.0001,0.001,0.01,0.1` repeated 2 times. Here, each group has it's own set of mixtures separated by a semi-colon with mixture `1 = 0.0001`, `2 = 0.001`, `3 = 0.01`, `4 = 0.1`.
 
+If you want to create your own annotations, we recommend adding MAF-LD groups as described in the paper. 
+
 Then you can use the command : 
 
 `src/hydra`\
@@ -61,7 +63,7 @@ Then you can use the command :
 `--groupIndexFile example/normal.group`\
 `--groupMixtureFile example/normal.mS`
 
-You should now have : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. See[BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options. You can also read the **Outputs** section in [Home](https://github.com/medical-genomics-group/hydra/wiki).
+You should now have : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options. You can also read the **Outputs** section in [Home](https://github.com/medical-genomics-group/hydra/wiki).
 
 
 If you wish to run **BayesW** ...
