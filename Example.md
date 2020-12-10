@@ -94,4 +94,7 @@ Second, you can run `extractBeta.sh` as follows :
 mkdir ../example/long_format_bayesRR_RC
 ./extractBeta.sh ../example long_format_bayesRR_RC t_M10K_N_5K 5 ../example/out_bayesRR_RC
 ```
+
+If you wish to use the `.cpn` binary file which stores SNP allocation to mixtures you can run the same command with `extractCpn.sh`. 
+
 **4. Summarising the posterior distribution**
