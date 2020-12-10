@@ -46,9 +46,11 @@ To run **BayesRR-RC** with annotations `a1` and `a2`, you will need two file loc
 
 If you want to create your own annotations, we recommend adding MAF-LD groups as described in the paper. 
 
-Then you can use the command : 
+Then you can create a directory for the output and use the command : 
 
 ```
+mkdir example/out_bayesRR_RC
+
 src/hydra \
 --number-individuals 5000 \
 --number-markers 10000 \
