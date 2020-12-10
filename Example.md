@@ -25,12 +25,12 @@ You can preprocess the `.bed/.bim/.fam` fileset with the command :
 
 ```
 src/hydra \
---bed-to-sparse \
---bfile example/t_M10K_N_5K \
---pheno example/normal.phen \
---blocks-per-rank 4 \
---sparse-dir example \
---sparse-basename t_M10K_N_5K
+  --bed-to-sparse \
+  --bfile example/t_M10K_N_5K \
+  --pheno example/normal.phen \
+  --blocks-per-rank 4 \
+  --sparse-dir example \
+  --sparse-basename t_M10K_N_5K
 ```
 
 This will generate sparse output files as `example/t_M10K_N_5K.{ss1, sl1, si1, ss2, sl2, si2}`. Options are described in [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing).
@@ -52,21 +52,21 @@ Then you can create a directory for the output and use the command :
 mkdir example/out_bayesRR_RC
 
 src/hydra \
---number-individuals 5000 \
---number-markers 10000 \
---mpibayes bayesMPI \
---pheno example/normal.phen \
---chain-length 5000 \
---thin 5 \
---mcmc-out-dir example/out_bayesRR_RC \
---mcmc-out-name t_M10K_N_5K \
---shuf-mark 1 \
---sync-rate 1 \
---sparse-dir example \
---sparse-basename t_M10K_N_5K \
---sparse-sync \
---groupIndexFile example/normal.group \
---groupMixtureFile example/normal.mS
+  --number-individuals 5000 \
+  --number-markers 10000 \
+  --mpibayes bayesMPI \
+  --pheno example/normal.phen \
+  --chain-length 5000 \
+  --thin 5 \
+  --mcmc-out-dir example/out_bayesRR_RC \
+  --mcmc-out-name t_M10K_N_5K \
+  --shuf-mark 1 \ 
+  --sync-rate 1 \
+  --sparse-dir example \
+  --sparse-basename t_M10K_N_5K \
+  --sparse-sync \
+  --groupIndexFile example/normal.group \
+  --groupMixtureFile example/normal.mS
 ```
 
 This run should take around 3 minutes. You will then find : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. 
