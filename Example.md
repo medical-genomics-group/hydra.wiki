@@ -14,7 +14,7 @@ You will find a simulated `.bed/.bim/.fam` fileset with 10000 markers and 5000 i
 
 **Phenotypes**
 
-We simulated two different phenotypes in `normal.phen` and `weibull.phen` drawing effect sizes from (1) a Normal distribution and (2) a Weibull distribution. For (1) we partitioned the genetic variance across two groups indexed in `normal.annot` with specific group variances : `a1 = 0.2` and `a2 = 0.3` written in `normal.h2`. We randomly selected 100 markers as causal variants that can be found in `normal.beta`. For (2) ...
+We simulated two different phenotypes in `normal.phen` and `weibull.phen` drawing effect sizes from (1) a Normal distribution and (2) a Weibull distribution. For (1) we partitioned the genetic variance across two groups indexed in `normal.annot` with specific group variances : `a1 = 0.4` and `a2 = 0.1` written in `normal.h2`. We randomly selected 100 markers as causal variants that can be found in `normal.beta`. For (2) ...
 
 
 **1. Generating sparse data**
@@ -60,19 +60,19 @@ src/hydra \
   --thin 5 \
   --mcmc-out-dir example/out_bayesRR_RC \
   --mcmc-out-name t_M10K_N_5K \
-  --shuf-mark 1 \ 
+  --shuf-mark 1 \
   --sync-rate 1 \
   --sparse-dir example \
   --sparse-basename t_M10K_N_5K \
   --sparse-sync \
   --groupIndexFile example/normal.group \
-  --groupMixtureFile example/normal.mS
+  --groupMixtureFile example/normal.mS \
 ```
 
-This run should take around 3 minutes. You will then find : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. 
+This run should take a few minutes. You will then find : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. 
 
 See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options. You can also read the **Outputs** section in [Home](https://github.com/medical-genomics-group/hydra/wiki).
-
+ 
 ###
 If you wish to run **BayesW** ...
 
@@ -98,3 +98,8 @@ mkdir ../example/long_format_bayesRR_RC
 If you wish to use the `.cpn` binary file which stores SNP allocation to mixtures you can run the same command with `extractCpn.sh`. 
 
 **4. Summarising the posterior distribution**
+
+You can now summarise the posterior distribution using R. As an example, we created a script called `plot_example.R` to summarise and plot the genetic variance explained by `a1` and `a2` and the genetic variance explained by mixtures `1 = 0.001`, `2 = 0.01` and `3 = 0.1`. _To reproduce this plot you can add the following seed when running BayesRR-RC : `--seed 47756503`._
+
+
+
