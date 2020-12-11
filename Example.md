@@ -99,4 +99,6 @@ If you wish to use the `.cpn` binary file which stores SNP allocation to mixture
 
 **4. Summarising the posterior distribution**
 
-You can now summarise the posterior distribution using R. We created the script `example/plot_example.R` to summarise and plot with the genetic variance explained by `a1` and `a2` and by mixtures `1 = 0.001`, `2 = 0.01` and `3 = 0.1`. _To reproduce `example/plot_example.pdf` you can add the following seed when running BayesRR-RC : `--seed 47756503`._
+You can now summarise the posterior distribution using R. We created the script `example/plot_example.R` to summarise and plot with the genetic variance explained by `a1` and `a2` and by mixtures `1 = 0.001`, `2 = 0.01` and `3 = 0.1`. 
+
+See [plot_example.pdf](https://github.com/medical-genomics-group/hydra/blob/add_example/example/plot_example.pdf). _To reproduce `example/plot_example.pdf` you can add the following seed when running BayesRR-RC : `--seed 47756503`._
