@@ -16,7 +16,7 @@ You will find a simulated `.bed/.bim/.fam` fileset with 10000 markers and 5000 i
 
 We simulated two different phenotypes in `normal.phen` and `Weibull.phen` drawing effect sizes from (a) a Normal distribution and (b) a Weibull distribution so that we could run BayesRR-RC and BayesW, respectively. For (a) we partitioned the genetic variance across two groups indexed in `normal.annot` with specific group variances: `a1 = 0.4` and `a2 = 0.1` written in `normal.h2`. We randomly selected 200 markers (100 in each group) as causal variants that can be found in `normal.beta`. 
 
-To run BayesW (b) there is an additional file `Weibull.phen` indicating whether a person was a failure (1) or censored (0). In this example the data does not have group-specific variances, however, it is possible to run BayesW also with groups, similarly as is demonstrated for BayesRR-RC. The hyperparameters used for simulating the data are written in `Weibull.h2`. We randomly selected 200 markers as causal variants that can be found in `Weibull.beta`. 
+To run BayesW (b) there is an additional file `Weibull.fail` indicating whether a person was a failure (1) or censored (0). In this example the data does not have group-specific variances, however, it is possible to run BayesW also with groups, similarly as is demonstrated for BayesRR-RC. The hyperparameters used for simulating the data are written in `Weibull.h2`. We randomly selected 200 markers as causal variants that can be found in `Weibull.beta`. 
 
 
 **1. Generating sparse data**
