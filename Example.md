@@ -18,7 +18,7 @@ We simulated two different phenotypes in `normal.phen` and `Weibull.phen` drawin
 
 To run BayesW (b) there is an additional file `Weibull.fail` indicating whether a person was a failure (1) or censored (0). In this example the data does not have group-specific variances, however, it is possible to run BayesW also with groups, similarly as is demonstrated for BayesRR-RC. The hyperparameters used for simulating the data are written in `Weibull.h2`. We randomly selected 200 markers as causal variants that can be found in `Weibull.beta`. 
 
-
+###
 **1. Generating sparse data**
 
 If you are dealing with large datasets, we build a sparse index file that can be used with the sparse index or mixed representation options to decrease the RAM memory footprint. The mixed representation is currently only implemented for BayesRR-RC. 
@@ -37,6 +37,7 @@ srun src/hydra \
 
 This will generate sparse output files as `example/t_M10K_N_5K.{ss1, sl1, si1, ss2, sl2, si2}`. Options are described in [Preprocessing](https://github.com/medical-genomics-group/hydra/wiki/Preprocessing).
 
+###
 
 **2. Running the models**
 
@@ -72,14 +73,13 @@ srun src/hydra \
 ```
 
 You will then find a `.csv` file with the model's hyper-parameters, a `.bet` binary file that stores the effect sizes, and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. 
-
-See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options. You can also read the **Outputs** section in [Home](https://github.com/medical-genomics-group/hydra/wiki).
  
 ###
 
-The example for running **BayesW** is without groups but in general, groups can be included via `.group` and `.mS` files as demonstrated in the previous example. If no group-specific files are given, we can pass the mixture constants via option --S, for example --S 0.001,0.01,0.1. It is also necessary to specify the number of quadrature points, for example --quad_points 25.
+The example for running **BayesW** is without groups but in general, groups can be included via `.group` and `.mS` files as demonstrated in the previous example. If no group-specific files are given, we can pass the mixture constants via option `--S`, for example `--S 0.001,0.01,0.1`. It is also necessary to specify the number of quadrature points, for example `--quad_points 25`.
 
-The program with the sparse files can be executed in the following way. The sparse files are created exactly the same way as demonstrated above.
+The program with the sparse files (created as described above) can be executed in the following way:
+
 ```
 mkdir example/out_bayesW
 
@@ -102,7 +102,10 @@ srun src/hydra \
   --S 0.001,0.01,0.1
 ```
 
-The data can be directly read from a bed file too. Then it is executed as
+###
+
+You can also read data directly from the `.bed/.bim/.fam` fileset when running BayesRR-RC and BayesW. To do so, you need to use option `--bfile` as follows:
+
 ```
 mkdir example/out_bayesW
 
@@ -123,7 +126,9 @@ srun src/hydra \
   --S 0.001,0.01,0.1
 ```
 
+Finally, you can also specify the `.bed/.bim/.fam` and `sparse` filesets with option `--threshold-fnz` to use the mixed representation for BayesRR-RC only. See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) and [BayesW](https://github.com/medical-genomics-group/hydra/wiki/BayesW-RC) for details and further options. We advice that you also read our [Home](https://github.com/medical-genomics-group/hydra/wiki) page.
 
+###
 
 **3. Convert binary files to long format**
 
@@ -145,6 +150,7 @@ srun ./extractBeta.sh ../example long_format_bayesRR_RC t_M10K_N_5K 5 ../example
 
 If you wish to use the `.cpn` binary file which stores SNP allocation to mixtures you can run the same command with `extractCpn.sh`. 
 
+###
 **4. Summarising the posterior distribution**
 
 You can now summarise the BayesRR-RC posterior distribution using R. We created a script `example/plot_example.R` to summarise and plot the genetic variance explained by `a1` and `a2` and by mixtures `1 = 0.001`, `2 = 0.01` and `3 = 0.1`. 
