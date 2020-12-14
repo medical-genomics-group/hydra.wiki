@@ -40,25 +40,25 @@ This will generate sparse output files as `example/t_M10K_N_5K.{ss1, sl1, si1, s
 
 **2. Running the models**
 
-To run **BayesRR-RC** with annotations `a1` and `a2`, you will need two file located in `example` : 
+To run **BayesRR-RC** with annotations `a1` and `a2`, you will need two files located in `example`: 
 
 1. `normal.group` where each line represents a SNP and contains an integer from 0 to 1 indicating to which group each SNP belongs. It is very important that the SNP order matches the SNP order in the `.bim` file. 
 
 2. `normal.mS` where you will find a matrix of slab variances with `0.0001,0.001,0.01,0.1` repeated 2 times. Here, each group has it's own set of mixtures separated by a semi-colon with mixture `1 = 0.001`, `2 = 0.01`, `3 = 0.1`.
 
-If you want to create your own annotations, we recommend adding MAF-LD groups as described in the paper. 
+In case if there is a need to create your own annotations, it is recommended to add MAF-LD groups as described in the paper. 
 
-Then you can create a directory for the output and use the command : 
+Then you can create a directory for the output and use the command: 
 
 ```
 mkdir example/out_bayesRR_RC
 
-src/hydra \
+srun src/hydra \
   --number-individuals 5000 \
   --number-markers 10000 \
   --mpibayes bayesMPI \
   --pheno example/normal.phen \
-  --chain-length 5000 \
+  --chain-length 500 \
   --thin 5 \
   --mcmc-out-dir example/out_bayesRR_RC \
   --mcmc-out-name t_M10K_N_5K \
@@ -71,12 +71,58 @@ src/hydra \
   --groupMixtureFile example/normal.mS \
 ```
 
-This run should take a few minutes. You will then find : a `.csv` file with the model's hyper-parameters, a `.bet` binary file which stores the effect sizes and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. 
+You will then find a `.csv` file with the model's hyper-parameters, a `.bet` binary file that stores the effect sizes, and a `.cpn` binary file which stores SNP allocation to mixtures in `example/out`. 
 
 See [BayesRR-RC](https://github.com/medical-genomics-group/hydra/wiki/BayesRR-RC) for details and further options. You can also read the **Outputs** section in [Home](https://github.com/medical-genomics-group/hydra/wiki).
  
 ###
-If you wish to run **BayesW** ...
+
+The example for running **BayesW** is without groups but in general, groups can be included via `.group` and `.mS` files as demonstrated in the previous example. If no group-specific files are given, we can pass the mixture constants via option --S, for example --S 0.001,0.01,0.1. It is also necessary to specify the number of quadrature points, for example --quad_points 25.
+
+The program with the sparse files can be executed in the following way. The sparse files are created exactly the same way as demonstrated above.
+```
+mkdir example/out_bayesW
+
+srun src/hydra \
+  --number-individuals 5000 \
+  --number-markers 10000 \
+  --mpibayes bayesWMPI \
+  --pheno example/Weibull.phen \
+  --failure example/Weibull.phen \
+  --quad_points 25 \
+  --chain-length 500 \
+  --thin 5 \
+  --mcmc-out-dir example/out_bayesW \
+  --mcmc-out-name t_M10K_N_5K \
+  --shuf-mark 1 \
+  --sync-rate 1 \
+  --sparse-dir example \
+  --sparse-basename t_M10K_N_5K \
+  --sparse-sync \
+  --S 0.001,0.01,0.1
+```
+
+The data can be directly read from a bed file too. Then it is executed as
+```
+mkdir example/out_bayesW
+
+srun src/hydra \
+  --number-individuals 5000 \
+  --number-markers 10000 \
+  --mpibayes bayesWMPI \
+  --pheno example/Weibull.phen \
+  --failure example/Weibull.phen \
+  --quad_points 25 \
+  --chain-length 500 \
+  --thin 5 \
+  --mcmc-out-dir example/out_bayesW \
+  --mcmc-out-name t_M10K_N_5K \
+  --shuf-mark 1 \
+  --sync-rate 1 \
+  --bfile example/t_M10K_N_5K \
+  --S 0.001,0.01,0.1
+```
+
 
 
 **3. Convert binary files to long format**
