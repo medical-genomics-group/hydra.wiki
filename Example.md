@@ -26,7 +26,7 @@ If you are dealing with large datasets, we build a sparse index file that can be
 You can preprocess the `.bed/.bim/.fam` fileset with the command : 
 
 ```
-src/hydra \
+srun src/hydra \
   --bed-to-sparse \
   --bfile example/t_M10K_N_5K \
   --pheno example/normal.phen \
@@ -127,7 +127,7 @@ srun src/hydra \
 
 **3. Convert binary files to long format**
 
-We will now extract the beta estimates from the `.bet` binary file. To do so, we need to convert the binary file to long format as described in [Extract bet cpn](https://github.com/medical-genomics-group/hydra/wiki/Extract-bet-cpn).
+We will now extract the beta estimates from the `.bet` binary file for the BayesRR-RC run. To do so, we need to convert the binary file to long format as described in [Extract bet cpn](https://github.com/medical-genomics-group/hydra/wiki/Extract-bet-cpn).
 
 First, you need to compile extraction script in `postproc`: 
 
@@ -140,13 +140,13 @@ Second, you can run `extractBeta.sh` as follows :
 
 ```
 mkdir ../example/long_format_bayesRR_RC
-./extractBeta.sh ../example long_format_bayesRR_RC t_M10K_N_5K 5 ../example/out_bayesRR_RC
+srun ./extractBeta.sh ../example long_format_bayesRR_RC t_M10K_N_5K 5 ../example/out_bayesRR_RC
 ```
 
 If you wish to use the `.cpn` binary file which stores SNP allocation to mixtures you can run the same command with `extractCpn.sh`. 
 
 **4. Summarising the posterior distribution**
 
-You can now summarise the posterior distribution using R. We created a script `example/plot_example.R` to summarise and plot the genetic variance explained by `a1` and `a2` and by mixtures `1 = 0.001`, `2 = 0.01` and `3 = 0.1`. 
+You can now summarise the BayesRR-RC posterior distribution using R. We created a script `example/plot_example.R` to summarise and plot the genetic variance explained by `a1` and `a2` and by mixtures `1 = 0.001`, `2 = 0.01` and `3 = 0.1`. 
 
-See [plot_example.pdf](https://github.com/medical-genomics-group/hydra/blob/add_example/example/plot_example.pdf). _To reproduce this plot you can add the following seed when running BayesRR-RC : `--seed 47756503`._
+See [plot_example.pdf](https://github.com/medical-genomics-group/hydra/blob/master/example/plot_example.pdf). _To reproduce this plot you can add the following seed when running BayesRR-RC : `--seed 47756503`._
