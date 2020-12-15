@@ -32,7 +32,6 @@ The two other main outputs are (1) a binary file with extension .bet, which stor
 
 If you find `hydra` useful for your research, please cite us :
 
-https://github.com/medical-genomics-group/hydra
-
+https://doi.org/10.1101/2020.09.04.20188433
 
 
