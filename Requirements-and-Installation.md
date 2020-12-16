@@ -1,9 +1,9 @@
-For the moment the software is is only available in architectures **AVX2** and **AVX512** and is compatible with **gcc** and **intel** compilers, we are working to make it compatible with clang.
+This software is designed for high performance computing (HPC). For the moment the software is is only available in architectures **AVX2** and **AVX512** and is compatible with **gcc** and **intel** compilers with respectively **mvapich2** and **intel mpi** libraries, we are working to make it compatible with clang.
 
 
 ## Install prerequisites
 
-The software has some pre-requisites to be installed.   
+In addition to an mpi library, the software has some pre-requisites to be installed:   
 
 eigen (http://eigen.tuxfamily.org/index.php?title=Main_Page)   
 boost (https://www.boost.org/)   
@@ -13,6 +13,9 @@ these can be easily installed in Linux:
 ```
 sudo apt-get install libeigen3-dev libboost-all-dev 
 ```
+
+
+
 
 ## Clone or download
 
@@ -40,4 +43,6 @@ cd hydra/src
 make
 ```
 
-You should obtain the executable hydra in src folder.
+You should obtain the executable hydra in src folder. 
+
+If there is an issue when compiling, look at the Makefile and make sure it suits your system requirements. 
