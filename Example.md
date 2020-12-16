@@ -7,6 +7,8 @@ Here, we will outline how to :
 3. convert the output binary files to long format
 4. summarise the posterior estimates to get the SNP heritability
 
+Make sure you are in the `hydra` folder to run the command lines.
+
 
 **Dataset**
 
@@ -26,7 +28,7 @@ If you are dealing with large datasets, we build a sparse index file that can be
 You can preprocess the `.bed/.bim/.fam` fileset with the command : 
 
 ```
-srun src/hydra \
+src/hydra \
   --bed-to-sparse \
   --bfile example/t_M10K_N_5K \
   --pheno example/normal.phen \
@@ -54,7 +56,7 @@ Then you can create a directory for the output and use the command:
 ```
 mkdir example/out_bayesRR_RC
 
-srun src/hydra \
+src/hydra \
   --number-individuals 5000 \
   --number-markers 10000 \
   --mpibayes bayesMPI \
@@ -83,7 +85,7 @@ The program with the sparse files (created as described above) can be executed i
 ```
 mkdir example/out_bayesW
 
-srun src/hydra \
+src/hydra \
   --number-individuals 5000 \
   --number-markers 10000 \
   --mpibayes bayesWMPI \
@@ -109,7 +111,7 @@ You can also read data directly from the `.bed/.bim/.fam` fileset when running B
 ```
 mkdir example/out_bayesW
 
-srun src/hydra \
+src/hydra \
   --number-individuals 5000 \
   --number-markers 10000 \
   --mpibayes bayesWMPI \
@@ -145,7 +147,7 @@ Second, you can run `extractBeta.sh` as follows :
 
 ```
 mkdir ../example/long_format_bayesRR_RC
-srun ./extractBeta.sh ../example long_format_bayesRR_RC t_M10K_N_5K 5 ../example/out_bayesRR_RC
+./extractBeta.sh ../example long_format_bayesRR_RC t_M10K_N_5K 5 ../example/out_bayesRR_RC
 ```
 
 If you wish to use the `.cpn` binary file which stores SNP allocation to mixtures you can run the same command with `extractCpn.sh`. 
