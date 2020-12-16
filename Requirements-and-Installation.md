@@ -3,7 +3,7 @@ This software is designed for high performance computing (HPC). For the moment t
 
 ## Install prerequisites
 
-In addition to an mpi library, the software has some pre-requisites to be installed:   
+In addition to the mpi library, the software has some pre-requisites to be installed:   
 
 eigen (http://eigen.tuxfamily.org/index.php?title=Main_Page)   
 boost (https://www.boost.org/)   
