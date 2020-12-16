@@ -9,7 +9,7 @@ Welcome to the `hydra` wiki!
 
 ## Getting started
 
-`hydra` is best supported by intel compilers on AVX >=2 architectures, in a single node, or on a distributed environment through MPI. See [Requirements and installation](https://github.com/medical-genomics-group/hydra/wiki/Requirements-and-Installation) for further details.
+`hydra` is designed for high performance computing (HPC) and is best supported by intel compilers on AVX >=2 architectures, in a single node, or on a distributed environment through MPI. See [Requirements and installation](https://github.com/medical-genomics-group/hydra/wiki/Requirements-and-Installation) for further details.
 
 ## Documentation
 
