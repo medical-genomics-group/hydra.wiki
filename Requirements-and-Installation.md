@@ -14,8 +14,7 @@ these can be easily installed in Linux:
 sudo apt-get install libeigen3-dev libboost-all-dev 
 ```
 
-
-
+Check modules available for your HPC cluster. 
 
 ## Clone or download
 
