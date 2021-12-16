@@ -116,7 +116,7 @@ src/hydra \
   --number-markers 10000 \
   --mpibayes bayesWMPI \
   --pheno example/Weibull.phen \
-  --failure example/Weibull.phen \
+  --failure example/Weibull.fail \
   --quad_points 25 \
   --chain-length 500 \
   --thin 5 \
